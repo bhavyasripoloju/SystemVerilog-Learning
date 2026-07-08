@@ -1,10 +1,10 @@
 # SystemVerilog-Learning
 RTL. Resilience. Repeat. A day-by-day SystemVerilog learning repository featuring concepts, code examples, practice tasks, and mini projects for VLSI and RTL Design
-Day 02 – SystemVerilog: 2-State Data Types
+Day 01 – SystemVerilog: 2-State Data Types
 
 📌 Overview
 
-On Day 2, I focused on understanding the fundamentals of SystemVerilog and explored 2-State Data Types through theory and hands-on coding.
+On Day 1, I focused on understanding the fundamentals of SystemVerilog and explored 2-State Data Types through theory and hands-on coding.
 
 ---
 
